@@ -1,114 +1,146 @@
 # Volopay Growth Intelligence & Outreach Platform
 
-A full-stack growth research and outreach workspace built for the Volopay Growth Intern Assignment. It includes a React/Vite dashboard, Express API, evidence-aware company research, optional Claude intelligence, a CRM pipeline, draft-only outreach, and interactive growth experiments.
+**A research-first growth workspace for finding relevant Indian D2C and e-commerce prospects, understanding their finance workflows, and preparing thoughtful outreach.**
 
-> **Research integrity:** the seeded list contains 12 real company names as demo research starting points. Company-level headquarters, growth events, event dates, finance leaders, titles, and LinkedIn profiles are deliberately not asserted. Seeded rows are marked **DEMO DATA / unverified** and have no source links. Add and review a dated primary or reputable source before marking a trigger verified. Outreach generation is blocked until that evidence is supplied. The app does not send messages.
+> **Submission status:** This repository contains a working interactive prototype and a proposed growth plan. The seeded company cohort is explicitly demo data: it does not claim recent company triggers, source-backed dates, verified finance contacts, or completed outreach. Add real evidence before presenting prospect research or generated drafts as assignment deliverables.
 
-## Project architecture
+## Project links
 
-```text
-client/                 React 18 single-page app, Vite, Tailwind CSS v4
-  src/App.jsx            Dashboard, research, AI, outreach, CRM, and growth modules
-  src/index.css          Responsive visual system and utility styles
-server/
-  index.js               Express API, validation, and static production serving
-  ai.js                  Claude Messages API and explicit mock-AI behavior
-  domain.js              Evidence rules, score reasoning, and health-check logic
-  store.js               MongoDB persistence with JSON-file fallback
-  data/seed.json         Clearly labeled demo cohort and initial workspace state
-  tests/                 Focused domain and evidence-gating tests
-plan.md                  Implementation plan and requirement mapping
-```
+- **Source code:** [GitHub repository](https://github.com/deveshtyagi725/Volopay-Growth-Intern-Assignment-Submission)
+- **Growth plan:** [docs/growth-plan.md](docs/growth-plan.md)
+- **Prospect research worksheet:** [docs/prospect-research-template.csv](docs/prospect-research-template.csv)
+- **Submission and sharing checklist:** [docs/submission-checklist.md](docs/submission-checklist.md)
+- **Five-minute demo outline:** [docs/demo-video-script.md](docs/demo-video-script.md)
+- **Local run instructions:** below and in this README
+- **Hosted app:** Not deployed. Run locally using the steps below, or deploy before submitting if a live URL is expected.
 
-### Implemented modules
+## Why this project
 
-- **Dashboard:** research-record totals, pipeline metrics, illustrative chart, recent activity, and target market selector.
-- **Research:** 12-company demo cohort, search/filter, add-company form, evidence editor, trigger/source/date verification, and contact fields that remain blank unless entered.
-- **AI intelligence:** 0–100 score, point-by-point reasoning, confidence, growth/expense hypothesis, and suggested outreach channel. Mock mode identifies demo records as unresearched.
-- **Outreach:** email, LinkedIn connection request, LinkedIn DM, WhatsApp business draft generation for up to five verified prospects; five-day follow-up; the requested bank-cards/Tally objection. Generated messages are saved as **Draft — not sent**.
-- **CRM:** seven-stage Kanban board with drag-and-drop and stage selectors. “Contacted” is a manual simulation only.
-- **Relationship motions:** editable gifting plan, private CFO roundtable planner, and five referral-channel descriptions.
-- **New channel:** expense-management health check with recommendations and clearly illustrative, non-guaranteed ranges.
-- **Growth strategy:** all six motions, their flywheel, a Week 1 plan, and activities to postpone.
+The target market is **Indian D2C and e-commerce companies experiencing rapid expansion**. As teams grow, finance may need to coordinate marketing and operational spend, vendor payments, distributed teams, employee purchases, and spend controls. Those are market-level hypotheses—not claims about the needs of any specific company.
 
-## Requirements
+The app links these growth motions into one loop:
 
-- Node.js 20 or newer and npm.
-- MongoDB is optional. When `MONGODB_URI` is unset or the server cannot be reached at startup, the app uses persistent JSON storage at `server/data/state.json`.
-- No Claude key is needed for local use; the app uses clearly labeled mock AI.
+**Sourced research → relevant conversations → workflow learning → useful health-check content and events → trusted referrals → better research.**
 
-## Install and run
+## Assignment coverage
+
+| Assignment area | Project coverage | Important qualification |
+|---|---|---|
+| Dashboard and pipeline metrics | Interactive dashboard, chart, recent activity | Seed chart is illustrative; operational metrics start at zero. |
+| Target market and Volopay fit | Market selector and fit rationale | Segment hypotheses, not company-specific findings. |
+| Company research | 12 real company names, research table, source/contact fields, evidence editor | Seeded company records are demo/unverified; current triggers, dates, source citations, and finance contacts still need researching. |
+| AI growth intelligence | Score, reasoning, finance-workflow hypotheses, channel recommendation | Mock AI works locally; Claude path is optional and has not been tested with an external account. |
+| Personalized outreach and follow-ups | Four channels, up to five prospects, five-day follow-up, objection response | Draft generation requires user-verified trigger, date, and source. No messages are sent. |
+| Gifting and CFO event | Editable gifting plan and private roundtable planner | Budgets and plans are illustrative and require approval. |
+| Valuable people and new channel | Five referral channels and interactive expense health check | Assessment outputs are illustrative, not savings or guarantees. |
+| Growth strategy | Six motions, flywheel, Week 1 plan, and postponed activities | The accompanying plan is a proposal, not a report of results. |
+| Reproducibility | Setup guide, environment variables, tests, and monthly workflow | MongoDB and Claude credentials are not supplied. |
+
+### Research integrity
+
+The seed file at `server/data/seed.json` contains 12 company names as research starting points. Other company-level research fields are blank or labeled unverified. Website URLs are organization links, not evidence for a recent growth trigger. The app does not scrape the web or LinkedIn and does not independently verify sources.
+
+To make a record eligible for outreach, enter a specific development, its date, and a source that supports it; confirm the source yourself; then attest that any contact details entered are verified. The app prevents unverified records from generating customer-facing drafts. Do not remove this gate by substituting hypothetical triggers.
+
+## Product walkthrough
+
+1. **Overview:** inspect the market, dashboard, and clearly labeled illustrative chart.
+2. **Company research:** search the demo cohort, add a company, and open **Review** to enter a sourced trigger and verified contact details.
+3. **AI intelligence:** review the fit score, point-by-point reasoning, confidence, and suggested next action.
+4. **Outreach studio:** after research is verified, select up to five prospects and generate human-reviewable drafts. Drafts are stored as **Draft — not sent**.
+5. **CRM pipeline:** move prospects across seven stages by dragging or using the stage selector. “Contacted” is a manual simulation; it sends nothing.
+6. **Growth motions:** edit gifting and event plans, review partnership channels, complete the expense health check, and inspect the six-motion strategy.
+
+## Run locally
+
+### Requirements
+
+- Node.js 20 or newer
+- npm
+- MongoDB is optional; no API key is required for local mock-AI use
+
+### Install and start
 
 ```powershell
-npm install
+git clone https://github.com/deveshtyagi725/Volopay-Growth-Intern-Assignment-Submission.git
+Set-Location Volopay-Growth-Intern-Assignment-Submission
+npm ci
 Copy-Item .env.example .env
 npm run dev
 ```
 
-Open the Vite URL printed in the terminal (normally `http://localhost:5173`). The Express API runs on `http://localhost:3001`. The development server proxies `/api` requests to Express.
+Open `http://localhost:5173`. The Express API runs on `http://localhost:3001`; Vite proxies `/api` requests to it.
 
-Run the focused checks and production build:
+### Tests and production build
 
 ```powershell
 npm test
 npm run build
-```
-
-For production, build the client and start the API/static server:
-
-```powershell
-npm run build
 npm start
 ```
 
-Set `PORT` as needed. The Express server serves `dist/` after a production build.
+After building, `npm start` serves the production frontend and API on the configured `PORT` (default `3001`). `npm test` checks evidence gating, priority reasoning, and health-check behavior.
 
-## Environment variables
+## Configuration and integrations
 
-| Variable | Required | Purpose |
-|---|---:|---|
-| `PORT` | No | Express port; defaults to `3001`. |
-| `CLIENT_ORIGIN` | No | Allowed browser origin for CORS; defaults to `http://localhost:5173`. |
-| `MONGODB_URI` | No | MongoDB connection string. If absent or unavailable at startup, persistent local JSON is used. |
-| `ANTHROPIC_API_KEY` | No | Enables Claude-powered analysis and draft generation. Keep it in `.env`, never in frontend code. |
-| `ANTHROPIC_MODEL` | No | Claude model ID; defaults to `claude-3-5-sonnet-20241022`. Set a model currently enabled for your Anthropic account. |
+| Variable | Optional | Purpose |
+|---|---|---|
+| `PORT` | Yes | Express port; defaults to `3001`. |
+| `CLIENT_ORIGIN` | Yes | CORS origin; defaults to `http://localhost:5173`. |
+| `MONGODB_URI` | Yes | MongoDB connection string. If absent or unavailable at startup, the app uses persistent JSON storage. |
+| `ANTHROPIC_API_KEY` | Yes | Enables Claude-powered analysis and drafting. Keep this secret in `.env`, never in frontend code. |
+| `ANTHROPIC_MODEL` | Yes | Model identifier available to your Anthropic account. |
 
-When Claude is configured, research context sent to the Claude API includes the selected company record and its user-entered trigger/source. Confirm that your organization permits sending that data to the provider. API errors are surfaced; they do not silently become mock responses. Without a key, the app clearly labels generated content as **Mock AI**.
+Without a Claude key, the app reports **Mock AI** and uses deterministic local responses. With a key, selected research data is sent to the Claude API; confirm your organization permits that use. API errors are reported rather than silently replaced by mock output.
 
-MongoDB connectivity and Claude API credentials are optional integrations and have not been tested against external accounts in this workspace. The local JSON fallback and mock-AI paths are the default reproducible setup.
+The local JSON fallback was exercised. MongoDB connectivity and the external Claude API were not tested against an account in this project. No email, LinkedIn, WhatsApp, calendar, or CRM sending integration exists.
 
-## Research and add companies
+## Add and verify prospect research
 
-1. Open **Company research**. Seed rows contain real company names only as a demo cohort; validate all company and contact details independently.
-2. Select **Add company** to add a name, industry, and company website. This only creates an unverified research record.
-3. Open **Review** and enter a specific business development, its date, and a direct source URL. Use a source that supports the exact trigger; do not infer a trigger from the company website.
-4. Enter a finance decision-maker, title, or LinkedIn URL only if independently confirmed. Leave unknown fields blank.
-5. Review the source yourself and check the confirmation box before saving. Verification is a user attestation; the application does not crawl or independently verify URLs.
-6. Use **AI intelligence** to inspect the score and reasoning. Scores are directional prioritization aids, not customer facts.
+1. Go to **Company research → Add company**. A new company starts unverified.
+2. Open **Review** and enter a specific business development, its date, and a direct source URL.
+3. Add a finance decision-maker, job title, or LinkedIn URL only if independently confirmed; otherwise leave it blank.
+4. Read the source and verify the information before checking the source-review box.
+5. Review the score and rationale in **AI intelligence**. Treat pain points as hypotheses, not facts.
 
-The backend API for adding a company is `POST /api/companies`; the evidence editor calls `PUT /api/companies/:id/evidence`. The app intentionally does not auto-import prospects or scrape LinkedIn.
+The app's research verification is a user attestation; it does not crawl or validate the truth of a URL. A blank worksheet is provided at `docs/prospect-research-template.csv`.
 
 ## Generate and review outreach
 
-1. Verify evidence for one to five prospects in Company research.
-2. Open **Outreach studio**, select eligible prospects and one channel, then generate drafts.
-3. Review the trigger, recipient, claims, tone, and CTA manually. Use **Copy draft** to move it to your approved channel; no send integration exists.
-4. The follow-up tool requires a verified prospect and at least five days since contact. It generates another draft only.
-5. Use the objection response as a starting point and adapt it to the prospect’s stated workflow.
+1. Verify evidence for one to five prospects.
+2. In **Outreach studio**, select prospects and a channel: professional email, LinkedIn connection request, LinkedIn DM, or WhatsApp business message.
+3. Review every claim, source, recipient, tone, and CTA manually. Use **Copy draft** to transfer text to your approved process.
+4. Use the follow-up tool only after at least five days without a reply.
+5. Generated drafts remain stored as drafts; they are never sent by this application.
 
-Each draft is persisted with the channel, AI mode, and **Draft — not sent** status. Re-running generation creates another draft; it does not overwrite or send an earlier one.
+## Key prompts and skills used
 
-## Persistence and monthly reuse
+The implementation was guided by these prompt themes:
 
-- JSON fallback state is kept in `server/data/state.json`, which is ignored by Git. Back it up before replacing or resetting data.
-- On the first run, seed data initializes the local state. Later runs retain the existing state; editing `seed.json` does not overwrite an existing `state.json`.
-- With MongoDB configured and reachable at startup, the app stores the complete workspace state in the `growth_app_state` collection. Do not configure production MongoDB with demo records if you want a clean workspace.
-- Next month, restart the app and continue from saved state. Review trigger freshness and source links, archive or update stale prospects, add the new month’s researched companies, and use the pipeline to track current activity. Do not reuse a past trigger as current without checking its date.
-- For a fresh local demo, stop the app and move the specific `server/data/state.json` file to a backup location; the next start reinitializes from `seed.json`. This reset does not apply to MongoDB.
+- Build a **functional growth-research and outreach platform**, not a static landing page, for Indian D2C and e-commerce prospects.
+- Include company research, transparent AI prioritization, multi-channel draft generation, follow-ups, CRM tracking, gifting, events, partnerships, and an expense-management health check.
+- Never invent company triggers, people, dates, source URLs, or verification. Mark sample records as demo data when live research is unavailable.
+- Keep outbound messages draft-only and label estimates as illustrative rather than guaranteed savings.
+- Provide repeatable installation, testing, configuration, and monthly refresh instructions.
 
-## Safety and scope
+The `creating-implementation-plan` skill was used to structure `plan.md` and map the requested features. No live web-research or contact-scraping skill was used; the demo cohort is not represented as researched.
 
-- No email, LinkedIn, WhatsApp, calendar, or CRM provider integration is connected.
-- Moving a CRM stage to Contacted only changes the local simulation state.
-- Health-check ranges are illustrative arithmetic, not realized savings, forecasts, or guarantees.
-- Gifting and event figures are editable planning estimates; check applicable company policy and obtain approval before committing spend.
+## Submission preparation
+
+The repository is one component of the hand-in, not the complete hand-in. Use `docs/submission-checklist.md` to assemble the growth plan, verified prospect research and five reviewed drafts, repository/build link, and a video under five minutes in one Google Drive folder. Set the folder to **Anyone with the link → Viewer** and check access in a signed-out window.
+
+## Architecture
+
+```text
+client/                 React 18, Vite, Tailwind CSS v4
+  src/App.jsx            Dashboard, research, AI, outreach, CRM, and growth views
+  src/index.css          Responsive visual system
+server/
+  index.js               Express API and static production serving
+  ai.js                  Claude Messages API and mock-AI responses
+  domain.js              Evidence rules, score reasoning, health-check calculation
+  store.js               MongoDB with persistent JSON fallback
+  data/seed.json          Demo cohort and initial app state
+  tests/domain.test.js    Focused backend tests
+docs/                    Growth plan and submission support material
+```
