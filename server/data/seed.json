@@ -1,0 +1,43 @@
+{
+  "companies": [
+    { "id": "mamaearth", "name": "Mamaearth (Honasa Consumer)", "industry": "Beauty & personal care", "website": "https://mamaearth.in", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "nykaa", "name": "Nykaa (FSN E-Commerce Ventures)", "industry": "Beauty & lifestyle e-commerce", "website": "https://www.nykaa.com", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "boat", "name": "boAt (Imagine Marketing)", "industry": "Consumer electronics", "website": "https://www.boat-lifestyle.com", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "lenskart", "name": "Lenskart", "industry": "Eyewear e-commerce", "website": "https://www.lenskart.com", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "meesho", "name": "Meesho", "industry": "Social commerce", "website": "https://www.meesho.com", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "wakefit", "name": "Wakefit", "industry": "Home & sleep products", "website": "https://www.wakefit.co", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "pepperfry", "name": "Pepperfry", "industry": "Home & furniture e-commerce", "website": "https://www.pepperfry.com", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "sugar", "name": "SUGAR Cosmetics", "industry": "Beauty & personal care", "website": "https://www.sugarcosmetics.com", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "firstcry", "name": "FirstCry (Brainbees Solutions)", "industry": "Baby & kids e-commerce", "website": "https://www.firstcry.com", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "zepto", "name": "Zepto", "industry": "Quick commerce", "website": "https://www.zepto.com", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "bigbasket", "name": "bigbasket (Tata Digital)", "industry": "Online grocery", "website": "https://www.bigbasket.com", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 },
+    { "id": "wholetruth", "name": "The Whole Truth Foods", "industry": "Packaged food & D2C", "website": "https://thewholetruthfoods.com", "headquarters": "Unverified (demo record)", "trigger": "", "triggerDate": "", "sourceUrl": "", "decisionMaker": "Unverified", "jobTitle": "Unverified", "linkedinUrl": "", "verified": false, "stage": "Identified", "priorityScore": 65 }
+  ],
+  "drafts": [],
+  "gifts": [
+    { "id": "gift-demo-1", "prospect": "Finance leader (name unverified)", "company": "Selected D2C prospect", "idea": "Personalized finance operations toolkit", "reason": "Useful, low-pressure follow-up after a relevant conversation", "personalization": "Add a note referencing a verified public business update", "budget": 1800, "status": "Idea" }
+  ],
+  "event": {
+    "name": "The Spend Smarter CFO Roundtable",
+    "theme": "Building control into fast-moving D2C finance operations",
+    "audience": "CFOs and finance/operations leaders at Indian D2C and e-commerce companies",
+    "venueType": "Private meeting room or curated virtual roundtable",
+    "attendees": 10,
+    "agenda": ["Welcome and peer introductions", "Scaling marketing and vendor spend", "Cards, controls, and accounting workflows", "Open discussion and next steps"],
+    "budget": 35000,
+    "registration": "Planning"
+  },
+  "activities": [
+    { "id": "activity-1", "title": "Demo company cohort added", "detail": "12 real company names added as unverified research starting points.", "time": "Today", "kind": "research" },
+    { "id": "activity-2", "title": "Evidence-first outreach enabled", "detail": "Customer-facing drafts require a verified trigger and source URL.", "time": "Today", "kind": "outreach" },
+    { "id": "activity-3", "title": "Growth motions mapped", "detail": "Outbound, inbound, gifting, events, partnerships, and health check.", "time": "Today", "kind": "strategy" }
+  ],
+  "pipelineHistory": [
+    { "month": "Jul", "researched": 12, "qualified": 5, "meetings": 1 },
+    { "month": "Aug", "researched": 18, "qualified": 8, "meetings": 2 },
+    { "month": "Sep", "researched": 24, "qualified": 11, "meetings": 3 },
+    { "month": "Oct", "researched": 31, "qualified": 15, "meetings": 4 },
+    { "month": "Nov", "researched": 39, "qualified": 19, "meetings": 6 },
+    { "month": "Dec", "researched": 48, "qualified": 24, "meetings": 8 }
+  ]
+}

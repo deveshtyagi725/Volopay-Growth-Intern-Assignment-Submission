@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+server/data/state.json
+server/data/state.json.tmp
+npm-debug.log*
