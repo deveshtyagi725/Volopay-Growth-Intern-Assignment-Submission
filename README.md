@@ -11,6 +11,7 @@
 - **Source code:** [GitHub repository](https://github.com/deveshtyagi725/Volopay-Growth-Intern-Assignment-Submission)
 - **Growth plan:** [docs/growth-plan.md](docs/growth-plan.md)
 - **Prospect research worksheet:** [docs/prospect-research-template.csv](docs/prospect-research-template.csv)
+- **Outreach drafts:** [docs/outreach-drafts.md](docs/outreach-drafts.md)
 - **Submission and sharing checklist:** [docs/submission-checklist.md](docs/submission-checklist.md)
 - **Project video (up to five minutes):** [Watch the video](https://drive.google.com/file/d/1pH5ZEcZQpdfk3uPZSVUyxJGRVJUcpPsB/view?usp=sharing)
 - **Local run instructions:** below and in this README
@@ -129,7 +130,7 @@ The `creating-implementation-plan` skill was used to structure `plan.md` and map
 
 ## Submission preparation
 
-The repository is one component of the hand-in, not the complete hand-in. Use `docs/submission-checklist.md` to assemble the growth plan, verified prospect research and five reviewed drafts, repository/build link, and a video under five minutes in one Google Drive folder. Set the folder to **Anyone with the link → Viewer** and check access in a signed-out window.
+The growth plan, research worksheet, outreach-draft pack, run instructions, and prompts/skills notes are organized in this repository. The project video is linked above. The company instructions shared for this assignment request one Google Drive folder; submitting only this GitHub repository is an alternative, not a confirmed replacement for that requirement. If the evaluator requires the stated format, create the Drive folder and add the repository and video links. See `docs/submission-checklist.md` before submitting.
 
 ## Architecture
 

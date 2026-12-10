@@ -1,32 +1,30 @@
-# Submission Checklist
+# GitHub Submission Packet
 
-Use one Google Drive folder for the final hand-in. The folder should contain links or files for each deliverable below.
+This repository organizes the project materials and links in one place. **The assignment instructions shared in chat request a Google Drive folder. A GitHub-only submission may not meet that requirement.** Confirm the recruiter accepts GitHub as a substitute; otherwise create the requested Drive folder and add the repository and video links.
 
-## Required items
+## Deliverables
 
-- [ ] **Growth plan:** use and adapt [growth-plan.md](growth-plan.md). Replace assumptions with assignment-appropriate research and team-approved claims.
-- [ ] **Prospect research:** complete the [research worksheet](prospect-research-template.csv) with 10–15 researched companies, dated source URLs, and independently verified finance contacts where available. Leave unavailable fields blank.
-- [ ] **Five outreach drafts:** generate drafts only from evidence-qualified records in the app. Each should mention its real, sourced company trigger and be manually reviewed. Keep a copy in the Drive folder; drafts are not sent by the app.
-- [ ] **Build link:** add the [GitHub repository](https://github.com/deveshtyagi725/Volopay-Growth-Intern-Assignment-Submission). The README explains how to run it. If the assignment expects a hosted application, deploy it and add the public URL; there is no hosted deployment in this repository yet.
-- [ ] **Prompts/skills:** link this repository’s README section, **Key prompts and skills used**, or include an exported copy.
-- [ ] **Video (up to five minutes):** [Watch the project video](https://drive.google.com/file/d/1pH5ZEcZQpdfk3uPZSVUyxJGRVJUcpPsB/view?usp=sharing). Confirm the link opens for viewers without requesting access.
+- [ ] **Growth plan:** [growth-plan.md](growth-plan.md). Review and adapt the proposal to your own reasoning and the assignment evidence.
+- [ ] **Prospect research:** complete [prospect-research-template.csv](prospect-research-template.csv) with 10–15 researched companies, dated source URLs, and independently verified finance contacts where available. Leave unknown fields blank.
+- [ ] **Five outreach drafts:** complete [outreach-drafts.md](outreach-drafts.md) only after the selected prospects have verified triggers and source links. Review every draft; the app does not send messages.
+- [ ] **Build and run instructions:** [GitHub repository](https://github.com/deveshtyagi725/Volopay-Growth-Intern-Assignment-Submission) and [README](../README.md). The app is not hosted; deploy it and add a public URL only if a live build is expected.
+- [ ] **Prompts/skills used:** see **Key prompts and skills used** in the [README](../README.md).
+- [ ] **Project video (up to five minutes):** [Watch the video](https://drive.google.com/file/d/1pH5ZEcZQpdfk3uPZSVUyxJGRVJUcpPsB/view?usp=sharing).
 
-## Google Drive access check
+## Link and access checks
 
-1. Create one folder and add the growth plan, research/drafts, and video/build links.
-2. Set folder access to **Anyone with the link → Viewer**.
-3. Check that each file inherits access or has compatible link-sharing settings.
-4. Open the folder, documents, video, and hosted app (if used) in a signed-out/incognito browser.
-5. Confirm there is no access request, missing file, broken URL, or secret in a shared document.
-6. Submit the folder link before the deadline, which is 24 hours after receiving the assignment.
+1. Confirm the GitHub repository and each linked file open for the evaluator.
+2. Confirm the video link is viewable without requesting access.
+3. If the evaluator requires the specified Drive folder, create it, set **Anyone with the link → Viewer**, and add the GitHub repository and video links.
+4. Open all shared links in a signed-out/incognito browser.
+5. Check that no secrets or private contact information are included.
+6. Submit within 24 hours of receiving the assignment.
 
-## Final quality check
+## Final review
 
-- [ ] Personally review the repository and be able to explain the product decisions, code, tests, and limitations in the video.
-- [ ] Adapt the proposed growth plan to your own reasoning and the assignment evidence; do not present this draft as a record of work you have not done.
-- [ ] No demo trigger or fabricated contact is presented as fact.
-- [ ] Each outreach message is specific to its verified trigger and has a concise CTA.
-- [ ] No message is described as sent unless it was actually sent through an approved channel.
-- [ ] All scores and health-check estimates are labeled as directional/illustrative where applicable.
-- [ ] The video is under five minutes and opens for a viewer without requesting access.
-- [ ] Repository README and run commands are current.
+- [ ] Personally review the repository and be able to explain its product decisions, code, tests, and limitations.
+- [ ] Adapt the proposed growth plan; do not present this draft as a record of work not done.
+- [ ] Do not present demo triggers, fabricated contacts, or illustrative numbers as verified facts.
+- [ ] Each outreach draft references its verified company-specific trigger and has a concise CTA.
+- [ ] Do not describe a message as sent unless it was actually sent through an approved channel.
+- [ ] Confirm the video is no longer than five minutes and opens for a viewer.
