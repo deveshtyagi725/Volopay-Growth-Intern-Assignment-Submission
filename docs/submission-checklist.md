@@ -22,6 +22,8 @@ Use one Google Drive folder for the final hand-in. The folder should contain lin
 
 ## Final quality check
 
+- [ ] Personally review the repository and be able to explain the product decisions, code, tests, and limitations in the video.
+- [ ] Adapt the proposed growth plan to your own reasoning and the assignment evidence; do not present this draft as a record of work you have not done.
 - [ ] No demo trigger or fabricated contact is presented as fact.
 - [ ] Each outreach message is specific to its verified trigger and has a concise CTA.
 - [ ] No message is described as sent unless it was actually sent through an approved channel.

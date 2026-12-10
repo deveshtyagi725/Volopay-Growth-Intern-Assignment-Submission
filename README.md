@@ -4,6 +4,8 @@
 
 > **Submission status:** This repository contains a working interactive prototype and a proposed growth plan. The seeded company cohort is explicitly demo data: it does not claim recent company triggers, source-backed dates, verified finance contacts, or completed outreach. Add real evidence before presenting prospect research or generated drafts as assignment deliverables.
 
+**AI assistance:** Copilot SDK in VS Code assisted with the initial application and documentation from the assignment brief. The prompts and planning skill used are listed below because the hand-in asks for them. Review, adapt, and be ready to explain the work before submitting; the current prospect cohort is not live research.
+
 ## Project links
 
 - **Source code:** [GitHub repository](https://github.com/deveshtyagi725/Volopay-Growth-Intern-Assignment-Submission)
