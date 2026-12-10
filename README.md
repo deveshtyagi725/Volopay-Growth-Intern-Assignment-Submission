@@ -12,7 +12,7 @@
 - **Growth plan:** [docs/growth-plan.md](docs/growth-plan.md)
 - **Prospect research worksheet:** [docs/prospect-research-template.csv](docs/prospect-research-template.csv)
 - **Submission and sharing checklist:** [docs/submission-checklist.md](docs/submission-checklist.md)
-- **Five-minute demo outline:** [docs/demo-video-script.md](docs/demo-video-script.md)
+- **Project video (up to five minutes):** [Watch the video](https://drive.google.com/file/d/1pH5ZEcZQpdfk3uPZSVUyxJGRVJUcpPsB/view?usp=sharing)
 - **Local run instructions:** below and in this README
 - **Hosted app:** Not deployed. Run locally using the steps below, or deploy before submitting if a live URL is expected.
 

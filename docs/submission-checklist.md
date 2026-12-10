@@ -9,7 +9,7 @@ Use one Google Drive folder for the final hand-in. The folder should contain lin
 - [ ] **Five outreach drafts:** generate drafts only from evidence-qualified records in the app. Each should mention its real, sourced company trigger and be manually reviewed. Keep a copy in the Drive folder; drafts are not sent by the app.
 - [ ] **Build link:** add the [GitHub repository](https://github.com/deveshtyagi725/Volopay-Growth-Intern-Assignment-Submission). The README explains how to run it. If the assignment expects a hosted application, deploy it and add the public URL; there is no hosted deployment in this repository yet.
 - [ ] **Prompts/skills:** link this repository’s README section, **Key prompts and skills used**, or include an exported copy.
-- [ ] **Video:** record a walkthrough no longer than five minutes. Use [demo-video-script.md](demo-video-script.md) as a timing guide; replace the demo-data discussion with real evidence only after you have sourced it.
+- [ ] **Video (up to five minutes):** [Watch the project video](https://drive.google.com/file/d/1pH5ZEcZQpdfk3uPZSVUyxJGRVJUcpPsB/view?usp=sharing). Confirm the link opens for viewers without requesting access.
 
 ## Google Drive access check
 
